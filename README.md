@@ -1,5 +1,4 @@
-# 🤗 Advanced Transformers & Hugging Face Assignment
-
+# 🤗 Advanced Transformers & Hugging Face
 **Course:** Artificial Intelligence / Deep Learning | **Marks:** 25
 
 ---
